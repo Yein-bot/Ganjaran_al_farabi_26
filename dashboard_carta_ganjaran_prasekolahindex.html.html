@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta Ganjaran Prasekolah Al Farabi 2026</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Google Fonts - Fredoka / Bubblegum Sans / Poppins / Dancing Script untuk tandatangan -->
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Dancing+Script:wght@700&family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Fredoka', sans-serif;
+      background-color: #fefce8; /* Latar belakang kuning lembut ceria */
+      background-image: radial-gradient(#fde047 1.2px, transparent 1.2px), radial-gradient(#fde047 1.2px, #fefce8 1.2px);
+      background-size: 40px 40px;
+      background-position: 0 0, 20px 20px;
+    }
+    .font-kids-title {
+      font-family: 'Bubblegum Sans', cursive;
+    }
+    .font-signature {
+      font-family: 'Dancing Script', cursive;
+    }
+    .playful-card {
+      transition: all 0.2s ease-in-out;
+      border: 3px solid #f3f4f6;
+    }
+    .playful-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1);
+    }
+    .star-animation {
+      transition: transform 0.2s ease-in-out;
+    }
+    .star-animation:hover {
+      transform: scale(1.3) rotate(15deg);
+    }
+    
+    /* Custom Scrollbar Ceria */
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #fef9c3;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #f59e0b;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <!-- BAR NAVIGASI ATAS CERIA -->
+  <nav class="bg-gradient-to-r from-amber-400 via-rose-400 to-indigo-500 text-white shadow-md sticky top-0 z-40 border-b-4 border-amber-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- TAJUK DENGAN MASKOT / IKON CERIA -->
+        <div class="flex items-center space-x-3">
+          <div class="bg-white p-2.5 rounded-2xl text-amber-500 shadow-md transform -rotate-3 hover:rotate-0 transition">
+            <i class="fa-solid fa-star-half-stroke text-3xl text-amber-400"></i>
+          </div>
+          <div>
+            <h1 class="font-kids-title text-2xl sm:text-3xl font-extrabold tracking-wide drop-shadow-md text-yellow-100">
+               Carta Ganjaran Prasekolah Al Farabi 2026 🎈
+            </h1>
+            <div class="flex items-center space-x-2">
+              <p class="text-xs text-white/90 font-medium hidden sm:block">Syabas Murid Rajin & Berakhlak Mulia!</p>
+              <!-- STATUS KONEKSI CLOUD REALTIME -->
+              <span id="syncStatusBadge" class="bg-emerald-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-sm flex items-center space-x-1 animate-pulse">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <span>Memuatkan Awan...</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STATUS LOG MASUK & BUTANG TUKAR PERANAN -->
+        <div class="flex items-center space-x-3">
+          <div class="text-right hidden sm:block">
+            <div id="userRoleBadge" class="inline-block px-3 py-1 bg-white/20 text-white text-xs font-bold rounded-full backdrop-blur-md border border-white/30 shadow-sm">
+              <i class="fa-solid fa-user-shield mr-1"></i> Mod Guru (Pentadbir)
+            </div>
+            <div id="userInfoText" class="text-xs text-yellow-100 font-bold mt-0.5">Cikgu Hidayah</div>
+          </div>
+          <button onclick="toggleLoginModal()" class="bg-amber-300 hover:bg-amber-200 text-indigo-950 font-extrabold px-4 py-2.5 rounded-2xl shadow-lg text-xs sm:text-sm transition border-2 border-amber-100 flex items-center space-x-1.5 transform hover:scale-105">
+            <i class="fa-solid fa-right-to-bracket text-base"></i>
+            <span id="loginBtnText">Tukar Peranan</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- KANDUNGAN UTAMA -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- BANNER KHAS IBU BAPA (CERIA) -->
+    <div id="parentNoticeBanner" class="hidden bg-gradient-to-r from-sky-400 to-indigo-500 text-white p-5 rounded-3xl shadow-lg border-4 border-white mb-6 transform hover:scale-[1.01] transition">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div class="flex items-center space-x-4">
+          <div class="w-12 h-12 bg-white text-sky-500 rounded-2xl flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-face-smile-beam"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-yellow-200">Selamat Datang Ibu & Bapa! ✨</h3>
+            <p class="text-xs text-sky-100">Laporan Bintang & Sahsiah untuk Anak Kesayangan: <span id="parentStudentName" class="font-extrabold text-white underline underline-offset-2"></span></p>
+          </div>
+        </div>
+        <div class="flex items-center space-x-2">
+          <button onclick="openPrintPreview('parent')" class="text-xs bg-amber-400 hover:bg-amber-300 text-indigo-950 font-bold px-4 py-2.5 rounded-xl shadow-md flex items-center space-x-1.5 border border-amber-200">
+            <i class="fa-solid fa-print"></i>
+            <span>Cetak Slip Anak</span>
+          </button>
+          <button onclick="switchRole('teacher')" class="text-xs bg-white/20 hover:bg-white/30 text-white font-bold px-3 py-2.5 rounded-xl border border-white/30">
+            Kembali Mod Guru
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- KAWALAN PENTADBIR: PEMILIH BULAN & KAD STATISTIK CERIA -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+      
+      <!-- Pilihan Bulan Ceria -->
+      <div class="bg-white p-4 rounded-3xl shadow-md border-4 border-amber-300 md:col-span-1 flex flex-col justify-between">
+        <label for="monthSelect" class="block text-xs font-bold text-amber-600 uppercase tracking-wider mb-2 flex items-center">
+          <i class="fa-solid fa-calendar-star mr-1.5 text-base text-amber-500"></i> Pilih Bulan Rekod
+        </label>
+        <select id="monthSelect" onchange="changeMonth()" class="w-full bg-amber-50 border-2 border-amber-300 rounded-2xl px-3 py-2.5 font-bold text-amber-900 focus:outline-none focus:ring-2 focus:ring-amber-400">
+          <option value="1">🌸 Januari</option>
+          <option value="2">💖 Februari</option>
+          <option value="3">🌱 Mac</option>
+          <option value="4">🎈 April</option>
+          <option value="5">🐝 Mei</option>
+          <option value="6">☀️ Jun</option>
+          <option value="7">🌊 Julai</option>
+          <option value="8">🌺 Ogos</option>
+          <option value="9">🍂 September</option>
+          <option value="10">🎃 Oktober</option>
+          <option value="11">🚀 November</option>
+          <option value="12">🎄 Disember</option>
+        </select>
+      </div>
+
+      <!-- Kad Analisis 1: Jumlah Murid -->
+      <div class="bg-gradient-to-br from-sky-400 to-blue-500 text-white p-4 rounded-3xl shadow-md border-4 border-white flex items-center space-x-4">
+        <div class="p-3 bg-white/20 rounded-2xl backdrop-blur-md text-white text-3xl">
+          <i class="fa-solid fa-children"></i>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase text-sky-100">Jumlah Murid</p>
+          <h3 id="totalStudentsCount" class="text-2xl font-extrabold text-white">25 Orang</h3>
+        </div>
+      </div>
+
+      <!-- Kad Analisis 2: Jumlah Bintang Bulan Ini -->
+      <div class="bg-gradient-to-br from-emerald-400 to-teal-500 text-white p-4 rounded-3xl shadow-md border-4 border-white flex items-center space-x-4">
+        <div class="p-3 bg-white/20 rounded-2xl backdrop-blur-md text-white text-3xl">
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase text-emerald-100">Bintang Terkumpul Bulan Ini</p>
+          <h3 id="totalStarsMonth" class="text-2xl font-extrabold text-white">0⭐</h3>
+        </div>
+      </div>
+
+      <!-- Kad Analisis 3: Murid Terbaik Bulan Ini -->
+      <div class="bg-gradient-to-br from-amber-400 via-rose-400 to-pink-500 text-white p-4 rounded-3xl shadow-lg border-4 border-white flex items-center space-x-4 relative overflow-hidden">
+        <div class="p-3 bg-white/20 rounded-2xl backdrop-blur-md text-yellow-200 text-3xl">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <div class="overflow-hidden z-10">
+          <p class="text-xs font-bold uppercase text-yellow-100">Bintang Paling Bersinar <span id="topStudentMonthName">Bulan Ini</span></p>
+          <h3 id="topStudentName" class="text-lg font-extrabold truncate text-white">Tiada Rekod</h3>
+          <p id="topStudentStars" class="text-xs font-bold text-yellow-200">0 Bintang</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MOD PANTAUAN IBU BAPA -->
+    <div id="parentDetailSection" class="hidden mb-8 space-y-6">
+      <div class="bg-white p-6 rounded-3xl shadow-lg border-4 border-sky-200">
+        <div class="flex justify-between items-center mb-4">
+          <h2 class="text-xl font-extrabold text-sky-900 flex items-center">
+            <i class="fa-solid fa-award text-amber-400 mr-2 text-2xl"></i> Laporan Lanjut Anak Anda
+          </h2>
+          <span class="text-xs bg-sky-100 text-sky-800 font-extrabold px-3 py-1 rounded-full border border-sky-300">Prasekolah Al Farabi 2026</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-sky-50 p-4 rounded-2xl border-2 border-sky-200 text-center">
+            <p class="text-xs font-bold text-sky-600 uppercase">Kedudukan Dalam Kelas</p>
+            <p id="parentChildRank" class="text-4xl font-extrabold text-sky-900 mt-1">#1</p>
+            <p class="text-xs text-sky-500 mt-1 font-medium">Berdasarkan bulan terkini</p>
+          </div>
+          <div class="bg-emerald-50 p-4 rounded-2xl border-2 border-emerald-200 text-center">
+            <p class="text-xs font-bold text-emerald-600 uppercase">Terkumpul Keseluruhan</p>
+            <p id="parentChildTotalStars" class="text-4xl font-extrabold text-emerald-900 mt-1">0 ⭐</p>
+            <p class="text-xs text-emerald-500 mt-1 font-medium">Januari hingga Disember</p>
+          </div>
+          <div class="bg-amber-50 p-4 rounded-2xl border-2 border-amber-200 text-center">
+            <p class="text-xs font-bold text-amber-600 uppercase">Kelakuan Baik Terbanyak</p>
+            <p id="parentChildTopBehavior" class="text-base font-extrabold text-amber-900 mt-2">Menolong Rakan</p>
+            <p class="text-xs text-amber-600 mt-1 font-medium">Sikap terpuji paling kerap</p>
+          </div>
+        </div>
+
+        <!-- Senarai Log Aktiviti Anak -->
+        <div class="mt-6">
+          <h3 class="text-md font-bold text-slate-700 mb-3 flex items-center">
+            <i class="fa-solid fa-heart text-rose-500 mr-2"></i> Log Kelakuan Baik (Bulan Terpilih)
+          </h3>
+          <div class="overflow-x-auto rounded-2xl border-2 border-slate-200">
+            <table class="w-full text-left text-sm text-slate-600">
+              <thead class="bg-slate-100 text-xs font-bold uppercase text-slate-500">
+                <tr>
+                  <th class="px-4 py-3">Tarikh</th>
+                  <th class="px-4 py-3">Amalan Baik / Pujian Guru</th>
+                  <th class="px-4 py-3 text-center">Bintang</th>
+                </tr>
+              </thead>
+              <tbody id="parentBehaviorLogsTable" class="divide-y divide-slate-100">
+                <!-- Dijana secara dinamik -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB PANEL: JADUAL GANJARAN & ANALISIS BULANAN -->
+    <div class="bg-white rounded-3xl shadow-xl border-4 border-amber-200 overflow-hidden mb-8">
+      <!-- Header Tab -->
+      <div class="border-b-4 border-amber-100 bg-amber-50/60 px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex space-x-2">
+          <button id="tabTableBtn" onclick="switchTab('table')" class="px-5 py-2.5 rounded-2xl text-sm font-extrabold bg-amber-400 text-indigo-950 shadow-md border-2 border-amber-300">
+            <i class="fa-solid fa-list-stars mr-1.5"></i> Carta Murid
+          </button>
+          <button id="tabAnalyticsBtn" onclick="switchTab('analytics')" class="px-5 py-2.5 rounded-2xl text-sm font-extrabold text-slate-600 hover:bg-amber-100 transition">
+            <i class="fa-solid fa-chart-pie mr-1.5 text-rose-400"></i> Analisis Bulanan
+          </button>
+        </div>
+
+        <!-- Butang Cetak Utama & Pentadbir Guru -->
+        <div class="flex items-center space-x-2 flex-wrap gap-y-2">
+          <button onclick="openPrintPreview('all')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs px-4 py-2.5 rounded-2xl shadow transition flex items-center space-x-1.5 border-2 border-indigo-300">
+            <i class="fa-solid fa-print"></i>
+            <span>Cetak Carta Kelas</span>
+          </button>
+
+          <div id="teacherActions" class="flex items-center space-x-2">
+            <button onclick="openSignatureModal()" class="bg-teal-600 hover:bg-teal-500 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-2xl shadow transition flex items-center border-2 border-teal-300">
+              <i class="fa-solid fa-signature mr-1.5"></i> Set Tandatangan Digital
+            </button>
+            <button onclick="openAddStudentModal()" class="bg-rose-500 hover:bg-rose-400 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-2xl shadow transition flex items-center border-2 border-rose-300">
+              <i class="fa-solid fa-user-plus mr-1"></i> Tambah Murid
+            </button>
+            <button onclick="resetMonthStars()" class="bg-slate-200 hover:bg-rose-100 hover:text-rose-600 text-slate-600 font-extrabold text-xs px-3.5 py-2.5 rounded-2xl transition">
+              <i class="fa-solid fa-rotate-left mr-1"></i> Reset Bulan
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- KANDUNGAN TAB 1: SENARAI CARTA MURID -->
+      <div id="tabTable" class="p-4 sm:p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="studentCardContainer">
+          <!-- Kad Murid Ceria Akan Dijana Secara Dinamik di Sini -->
+        </div>
+      </div>
+
+      <!-- KANDUNGAN TAB 2: ANALISIS & GRAF BULANAN -->
+      <div id="tabAnalytics" class="p-6 hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <!-- Graf Kedudukan Top 8 -->
+          <div class="bg-slate-50 p-5 rounded-3xl border-2 border-slate-200">
+            <h3 class="text-md font-bold text-slate-700 mb-4 flex items-center">
+              <i class="fa-solid fa-chart-column text-indigo-500 mr-2 text-xl"></i> Top Murid Paling Bintang
+            </h3>
+            <div class="relative h-64 w-full">
+              <canvas id="topStudentsChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Ringkasan Carta Kelakuan Terbaik -->
+          <div class="bg-slate-50 p-5 rounded-3xl border-2 border-slate-200">
+            <h3 class="text-md font-bold text-slate-700 mb-4 flex items-center">
+              <i class="fa-solid fa-heart-circle-check text-rose-500 mr-2 text-xl"></i> Taburan Kelakuan Terpuji
+            </h3>
+            <div class="relative h-64 w-full flex justify-center">
+              <canvas id="behaviorPieChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white/80 backdrop-blur-md border-t-2 border-amber-200 py-4 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 text-center text-xs text-amber-900 font-bold">
+      🎈 Carta Ganjaran Prasekolah Al Farabi 2026 — Pendidikan Ceria, Akhlak Mulia 🌟
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL DIALOGS ==================== -->
+
+  <!-- MODAL 1: LOG MASUK / TUKAR PERANAN -->
+  <div id="loginModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 relative border-4 border-amber-300">
+      <button onclick="toggleLoginModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-16 h-16 bg-amber-100 text-amber-500 rounded-full flex items-center justify-center mx-auto mb-3 text-3xl shadow-inner border-2 border-amber-300">
+          <i class="fa-solid fa-user-gear"></i>
+        </div>
+        <h3 class="text-xl font-extrabold text-slate-800">Log Masuk Sistem</h3>
+        <p class="text-xs text-slate-500 mt-1">Sila pilih peranan anda untuk mengakses carta</p>
+      </div>
+
+      <div class="flex border-b-2 border-slate-200 mb-6">
+        <button id="roleBtnTeacher" onclick="selectRoleTab('teacher')" class="w-1/2 py-2.5 text-sm font-extrabold border-b-4 border-amber-500 text-amber-600">
+          <i class="fa-solid fa-user-tie mr-1"></i> Guru
+        </button>
+        <button id="roleBtnParent" onclick="selectRoleTab('parent')" class="w-1/2 py-2.5 text-sm font-extrabold text-slate-400 border-b-4 border-transparent hover:text-slate-600">
+          <i class="fa-solid fa-house-user mr-1"></i> Ibu Bapa
+        </button>
+      </div>
+
+      <!-- Form Guru -->
+      <form id="formTeacherLogin" onsubmit="handleTeacherLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Nama Guru</label>
+          <input type="text" id="teacherNameInput" value="Cikgu Hidayah" required class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Kata Laluan Guru</label>
+          <input type="password" id="teacherPasswordInput" placeholder="Masukkan kata laluan guru" required class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:outline-none">
+        </div>
+        <button type="submit" class="w-full bg-amber-400 hover:bg-amber-300 text-indigo-950 font-extrabold py-3 rounded-2xl shadow transition text-sm">
+          Log Masuk Sebagai Guru
+        </button>
+      </form>
+
+      <!-- Form Ibu Bapa -->
+      <form id="formParentLogin" onsubmit="handleParentLogin(event)" class="space-y-4 hidden">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Pilih Nama Anak / Murid</label>
+          <select id="parentStudentSelect" class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-sky-400 focus:outline-none font-bold">
+            <!-- Senarai murid dijana dinamik -->
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Kata Laluan Ibu Bapa</label>
+          <input type="password" id="parentPassword" placeholder="Masukkan kata laluan ibu bapa" value="1234" required class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-sky-400 focus:outline-none">
+        </div>
+        <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-white font-extrabold py-3 rounded-2xl shadow transition text-sm">
+          Log Masuk Ibu Bapa
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- MODAL 2: TAMBAH BINTANG (HANYA TARIKH & DROPDOWN AMALAN BAIK) -->
+  <div id="addStarModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-6 relative border-4 border-emerald-300">
+      <button onclick="closeAddStarModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center space-x-3 mb-4">
+        <div class="p-3 bg-emerald-100 text-emerald-600 rounded-2xl text-2xl border border-emerald-300">
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-800">Beri Bintang Ganjaran ⭐</h3>
+          <p class="text-xs text-slate-500">Rekod amalan baik dilakukan oleh murid</p>
+        </div>
+      </div>
+
+      <!-- Paparan Kad Nama Murid Terpilih -->
+      <div class="bg-indigo-50 border-2 border-indigo-200 p-3.5 rounded-2xl flex items-center space-x-3 mb-4">
+        <div class="w-10 h-10 bg-indigo-600 text-white font-extrabold rounded-xl flex items-center justify-center text-base shadow-sm">
+          <i class="fa-solid fa-user-graduate"></i>
+        </div>
+        <div>
+          <span class="text-[11px] font-bold text-indigo-500 uppercase tracking-wide">Penerima Bintang:</span>
+          <h4 id="modalStudentNameDisplay" class="text-base font-extrabold text-indigo-950 leading-tight">Nama Murid</h4>
+        </div>
+      </div>
+
+      <form onsubmit="saveStarEntry(event)" class="space-y-4">
+
+        <!-- 1. Tarikh Amalan Baik -->
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Tarikh Amalan Baik</label>
+          <input type="date" id="modalDate" required class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm font-semibold focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+        </div>
+
+        <!-- 2. Dropdown Amalan Baik -->
+        <div>
+          <label class="block text-xs font-bold text-emerald-700 uppercase mb-1 flex items-center">
+            <i class="fa-solid fa-list-check mr-1.5 text-emerald-500"></i> Pilih Amalan Baik (Dropdown)
+          </label>
+          <select id="modalBehaviorSelect" onchange="checkCustomBehavior()" class="w-full border-2 border-emerald-300 bg-emerald-50/50 rounded-2xl px-3.5 py-2.5 text-sm font-bold text-emerald-950 focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+            <option value="🧹 Mengemas Mainan & Tempat Duduk">🧹 Mengemas Mainan & Tempat Duduk</option>
+            <option value="🤝 Menolong Guru & Rakan-rakan">🤝 Menolong Guru & Rakan-rakan</option>
+            <option value="⏰ Kehadiran Penuh & Datang Awal">⏰ Kehadiran Penuh & Datang Awal</option>
+            <option value="🚶‍♂️ Beratur Dengan Tertib & Tenang">🚶‍♂️ Beratur Dengan Tertib & Tenang</option>
+            <option value="✍️ Menyiapkan Tugasan / Aktiviti">✍️ Menyiapkan Tugasan / Aktiviti</option>
+            <option value="🗣️ Berbicara Sopan / Mengucapkan Salam & Terima Kasih">🗣️ Berbicara Sopan / Mengucapkan Salam & Terima Kasih</option>
+            <option value="👂 Mendengar Arahan Guru Dengan Baik">👂 Mendengar Arahan Guru Dengan Baik</option>
+            <option value="🤲 Berkongsi Makanan & Alat Tulis">🤲 Berkongsi Makanan & Alat Tulis</option>
+            <option value="🧼 Menjaga Kebersihan Diri & Mencuci Tangan">🧼 Menjaga Kebersihan Diri & Mencuci Tangan</option>
+            <option value="🍎 Makan Dengan Tertib & Membaca Doa">🍎 Makan Dengan Tertib & Membaca Doa</option>
+            <option value="📕 Rajin Membaca / Tekun Belajar">📕 Rajin Membaca / Tekun Belajar</option>
+            <option value="😃 Semangat, Ceria & Berakhlak Mulia">😃 Semangat, Ceria & Berakhlak Mulia</option>
+            <option value="✏️ Lain-lain (Taip Sendiri)">✏️ Lain-lain (Taip Sendiri)</option>
+          </select>
+        </div>
+
+        <div id="customBehaviorGroup" class="hidden">
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Sila Taip Amalan Baik Custom</label>
+          <input type="text" id="modalCustomBehavior" placeholder="Contoh: Menghormati rakan sekelas" class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+        </div>
+
+        <!-- 3. Bilangan Bintang Diberi -->
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Bilangan Bintang Diberi</label>
+          <select id="modalStarCount" class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm font-extrabold text-amber-500 focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+            <option value="1">⭐ +1 Bintang</option>
+            <option value="2">⭐⭐ +2 Bintang</option>
+            <option value="3">⭐⭐⭐ +3 Bintang</option>
+          </select>
+        </div>
+
+        <div class="pt-2 flex space-x-3">
+          <button type="button" onclick="closeAddStarModal()" class="w-1/2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-extrabold py-3 rounded-2xl text-sm transition">
+            Batal
+          </button>
+          <button type="submit" class="w-1/2 bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold py-3 rounded-2xl text-sm shadow transition">
+            Simpan & Beri Bintang
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: TAMBAH MURID BAHARU -->
+  <div id="addStudentModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 relative border-4 border-rose-300">
+      <button onclick="closeAddStudentModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center space-x-3 mb-4">
+        <div class="p-3 bg-rose-100 text-rose-500 rounded-2xl text-2xl border border-rose-300">
+          <i class="fa-solid fa-user-plus"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-800">Tambah Murid Baharu</h3>
+          <p class="text-xs text-slate-500">Daftar nama murid ke Prasekolah Al Farabi</p>
+        </div>
+      </div>
+
+      <form onsubmit="saveNewStudent(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Nama Penuh Murid</label>
+          <input type="text" id="newStudentNameInput" placeholder="Contoh: Muhammad Ali" required class="w-full border-2 border-slate-300 rounded-2xl px-3.5 py-2.5 text-sm font-bold focus:ring-2 focus:ring-rose-400 focus:outline-none">
+        </div>
+
+        <div class="pt-2 flex space-x-3">
+          <button type="button" onclick="closeAddStudentModal()" class="w-1/2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-extrabold py-3 rounded-2xl text-sm transition">
+            Batal
+          </button>
+          <button type="submit" class="w-1/2 bg-rose-500 hover:bg-rose-400 text-white font-extrabold py-3 rounded-2xl text-sm shadow transition">
+            Daftar Murid
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: DIALOG PENGESAHAN PADAM -->
+  <div id="confirmDeleteModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-sm w-full p-6 text-center relative border-4 border-rose-400">
+      <div class="w-16 h-16 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+        <i class="fa-solid fa-trash"></i>
+      </div>
+      <h3 class="text-lg font-extrabold text-slate-800">Padam Murid Ini?</h3>
+      <p class="text-sm text-slate-600 mt-2">Adakah anda pasti mahu memadam <span id="deleteStudentNameText" class="font-extrabold text-rose-600"></span> daripada carta?</p>
+
+      <div class="mt-6 flex space-x-3">
+        <button onclick="closeDeleteModal()" class="w-1/2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-extrabold py-2.5 rounded-2xl text-sm transition">
+          Batal
+        </button>
+        <button onclick="executeStudentDeletion()" class="w-1/2 bg-rose-600 hover:bg-rose-500 text-white font-extrabold py-2.5 rounded-2xl text-sm shadow transition">
+          Ya, Padam
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: PRATINJAU CETAK DOKUMEN -->
+  <div id="printPreviewModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-md z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] flex flex-col relative overflow-hidden border-4 border-indigo-300">
+      <div class="bg-indigo-900 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center space-x-2">
+          <i class="fa-solid fa-print text-amber-400 text-lg"></i>
+          <h3 class="font-extrabold text-base">Pratinjau Cetakan Dokumen</h3>
+        </div>
+        <button onclick="closePrintPreviewModal()" class="text-slate-300 hover:text-white transition text-xl">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto flex-grow bg-slate-100" id="printModalPreviewContent">
+        <!-- Dokumen cetak akan di-render di sini -->
+      </div>
+
+      <div class="bg-white border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs text-slate-500 font-medium">Buka di tetingkap baharu untuk cetakan tanpa sekatan:</p>
+        <div class="flex items-center space-x-2">
+          <button onclick="closePrintPreviewModal()" class="px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-extrabold text-xs rounded-xl transition">
+            Tutup
+          </button>
+          <button onclick="openPrintInNewWindow()" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs rounded-xl shadow transition flex items-center space-x-1.5">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>Buka & Cetak Tetingkap Baharu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 6: TANDATANGAN DIGITAL GURU -->
+  <div id="signatureModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 relative border-4 border-teal-300">
+      <button onclick="closeSignatureModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center space-x-3 mb-4">
+        <div class="p-3 bg-teal-100 text-teal-600 rounded-2xl text-2xl border border-teal-300">
+          <i class="fa-solid fa-signature"></i>
+        </div>
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-800">Tandatangan Digital Guru</h3>
+          <p class="text-xs text-slate-500">Lukis tandatangan anda untuk dimasukkan dalam cetakan</p>
+        </div>
+      </div>
+
+      <!-- Kawasan Canvas Pad Lukisan -->
+      <div class="border-2 border-dashed border-teal-400 rounded-2xl p-2 bg-slate-50 text-center mb-4 relative">
+        <canvas id="signaturePad" width="360" height="150" class="bg-white rounded-xl shadow-inner cursor-crosshair w-full h-[150px] touch-none"></canvas>
+        <span class="text-[10px] text-slate-400 block mt-1">Gunakan tetikus atau skrin sentuh untuk melukis</span>
+      </div>
+
+      <div class="flex space-x-2 justify-between">
+        <button type="button" onclick="clearSignaturePad()" class="px-3 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs rounded-xl transition flex items-center space-x-1">
+          <i class="fa-solid fa-eraser"></i>
+          <span>Padam semula</span>
+        </button>
+        <div class="flex space-x-2">
+          <button type="button" onclick="closeSignatureModal()" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs rounded-xl transition">
+            Batal
+          </button>
+          <button type="button" onclick="saveSignaturePad()" class="px-4 py-2 bg-teal-600 hover:bg-teal-500 text-white font-extrabold text-xs rounded-xl shadow transition flex items-center space-x-1">
+            <i class="fa-solid fa-check"></i>
+            <span>Simpan Tandatangan</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SCRIPT LOGIK APLIKASI + REAL-TIME FIRESTORE SYNC -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+    import { getAuth, signInWithCustomToken, signInAnonymously, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+    import { getFirestore, doc, setDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+    // 1. DATA ASAS MURID PRASEKOLAH AL FARABI
+    const defaultStudents = [
+      "Ahmad Ammar", "Aisyah Humaira", "Adam Rayyan", "Anisa Safiyya", "Aariz Zafran",
+      "Dania Batrisya", "Daniel Iqram", "Fatimah Az-Zahra", "Faris Naufal", "Harith Irfan",
+      "Izzara Nur", "Khadijah Medina", "Luqman Hakim", "Mia Mikaela", "Muhammad Ali",
+      "Nur Iman", "Nur Qalesya", "Omar Fayyadh", "Puteri Sara", "Rayan Mikael",
+      "Sarah Elyana", "Syed Aryan", "Taufiq Hidayat", "Zara Aleena", "Ziyad Yusuf"
+    ];
+
+    // Status Sistem (State)
+    let currentRole = 'teacher'; // 'teacher' atau 'parent'
+    let currentTeacherName = 'Cikgu Hidayah';
+    let selectedParentStudentId = '1';
+    let currentMonth = new Date().getMonth() + 1; // 1-12
+    let studentsData = [];
+    let studentIdToDelete = null;
+    let targetStudentForStarId = null; 
+    let teacherSignatureImage = null;
+    let currentPrintHTML = ''; 
+    let topChartInstance = null;
+    let behaviorChartInstance = null;
+
+    // Canvas Signature State
+    let sigCanvas, sigCtx;
+    let isDrawing = false;
+
+    // Firebase Setup
+    const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : {
+      apiKey: "",
+      authDomain: "default-app.firebaseapp.com",
+      projectId: "default-app",
+      storageBucket: "default-app.appspot.com",
+      messagingSenderId: "123456789",
+      appId: "1:123456789:web:default"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+    const classDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'classroom', 'al_farabi_2026');
+
+    // Palette warna avatar comel
+    const avatarColors = [
+      "bg-rose-100 text-rose-600 border-rose-300",
+      "bg-sky-100 text-sky-600 border-sky-300",
+      "bg-amber-100 text-amber-600 border-amber-300",
+      "bg-emerald-100 text-emerald-600 border-emerald-300",
+      "bg-purple-100 text-purple-600 border-purple-300"
+    ];
+
+    // Inisialisasi Firebase & Sync Awan
+    async function initFirebaseAndSync() {
+      try {
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+      } catch (err) {
+        console.error("Auth error:", err);
+      }
+
+      onAuthStateChanged(auth, (user) => {
+        if (user) {
+          updateSyncBadge('connected');
+          listenToCloudData();
+        } else {
+          updateSyncBadge('error');
+        }
+      });
+    }
+
+    function updateSyncBadge(status) {
+      const badge = document.getElementById('syncStatusBadge');
+      if (!badge) return;
+
+      if (status === 'connected') {
+        badge.className = "bg-emerald-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-sm flex items-center space-x-1";
+        badge.innerHTML = `<i class="fa-solid fa-cloud"></i><span>🟢 Sambungan Awan Aktif</span>`;
+      } else if (status === 'saving') {
+        badge.className = "bg-amber-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-sm flex items-center space-x-1 animate-pulse";
+        badge.innerHTML = `<i class="fa-solid fa-rotate"></i><span>Menyimpan ke Awan...</span>`;
+      } else {
+        badge.className = "bg-rose-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-sm flex items-center space-x-1";
+        badge.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i><span>Log Masuk Semula</span>`;
+      }
+    }
+
+    // Mendengar Perubahan Real-Time dari Firestore
+    function listenToCloudData() {
+      onSnapshot(classDocRef, (docSnap) => {
+        if (docSnap.exists()) {
+          const data = docSnap.data();
+          if (data.studentsData) {
+            studentsData = data.studentsData;
+            localStorage.setItem('prasekolah_alfarabi_stars_data', JSON.stringify(studentsData));
+          }
+          if (data.teacherSignatureImage) {
+            teacherSignatureImage = data.teacherSignatureImage;
+            localStorage.setItem('prasekolah_teacher_signature', teacherSignatureImage);
+          }
+        } else {
+          // Jika dokumen belum wujud di cloud, bina data lalai
+          initDefaultStudentsData();
+          saveToCloudData();
+        }
+        renderUI();
+      }, (error) => {
+        console.error("Firestore error:", error);
+      });
+    }
+
+    function initDefaultStudentsData() {
+      studentsData = defaultStudents.map((name, index) => {
+        let monthlyStars = {};
+        let logs = [];
+        for (let m = 1; m <= 12; m++) {
+          let randomStars = Math.floor(Math.random() * 5) + 1;
+          monthlyStars[m] = randomStars;
+
+          logs.push({
+            id: Date.now() + Math.random(),
+            month: m,
+            date: `2026-${m < 10 ? '0'+m : m}-10`,
+            behavior: "🧹 Mengemas Mainan & Tempat Duduk",
+            stars: randomStars
+          });
+        }
+
+        return {
+          id: String(index + 1),
+          name: name,
+          monthlyStars: monthlyStars,
+          logs: logs
+        };
+      });
+      localStorage.setItem('prasekolah_alfarabi_stars_data', JSON.stringify(studentsData));
+    }
+
+    async function saveToCloudData() {
+      if (!auth.currentUser) return;
+      updateSyncBadge('saving');
+
+      try {
+        await setDoc(classDocRef, {
+          studentsData: studentsData,
+          teacherSignatureImage: teacherSignatureImage || null,
+          lastUpdated: new Date().toISOString()
+        }, { merge: true });
+
+        updateSyncBadge('connected');
+      } catch (err) {
+        console.error("Gagal simpan ke awan:", err);
+        updateSyncBadge('error');
+      }
+    }
+
+    // 2. KAWALAN PAPARAN & UI
+    document.addEventListener('DOMContentLoaded', () => {
+      // Inisialisasi awal
+      const savedData = localStorage.getItem('prasekolah_alfarabi_stars_data');
+      if (savedData) {
+        studentsData = JSON.parse(savedData);
+      } else {
+        initDefaultStudentsData();
+      }
+
+      const savedSig = localStorage.getItem('prasekolah_teacher_signature');
+      if (savedSig) teacherSignatureImage = savedSig;
+
+      document.getElementById('modalDate').value = new Date().toISOString().split('T')[0];
+      document.getElementById('monthSelect').value = currentMonth;
+
+      initSignaturePad();
+      renderUI();
+
+      // Mula Sambungan Awan Real-Time
+      initFirebaseAndSync();
+    });
+
+    function renderUI() {
+      populateStudentDropdowns();
+      renderStudentCards();
+      updateHeaderAnalytics();
+      updateRoleUI();
+      renderParentSection();
+    }
+
+    // Render Murid Dalam Bentuk Kad Ceria
+    function renderStudentCards() {
+      const container = document.getElementById('studentCardContainer');
+      container.innerHTML = '';
+
+      studentsData.forEach((student, index) => {
+        const starsThisMonth = student.monthlyStars[currentMonth] || 0;
+        const colorClass = avatarColors[index % avatarColors.length];
+
+        let starIconsHtml = '';
+        if (starsThisMonth === 0) {
+          starIconsHtml = '<span class="text-xs text-slate-400 italic">Belum ada bintang</span>';
+        } else {
+          for (let i = 0; i < starsThisMonth; i++) {
+            starIconsHtml += `<span class="star-animation inline-block text-amber-400 text-xl mr-1 drop-shadow">⭐</span>`;
+          }
+        }
+
+        const card = document.createElement('div');
+        card.className = "bg-slate-50 p-4 rounded-3xl playful-card flex flex-col justify-between relative overflow-hidden";
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-2xl ${colorClass} border-2 flex items-center justify-center font-extrabold text-sm shadow-sm">
+                  ${student.name.charAt(0)}
+                </div>
+                <div>
+                  <h4 class="font-extrabold text-slate-800 text-base leading-tight">${student.name}</h4>
+                  <span class="text-[10px] text-slate-400 font-bold uppercase">No. ${index + 1}</span>
+                </div>
+              </div>
+              <div class="bg-amber-100 border border-amber-300 text-amber-900 font-extrabold text-xs px-2.5 py-1 rounded-full shadow-sm">
+                ${starsThisMonth} ⭐
+              </div>
+            </div>
+
+            <!-- Kawasan Bintang Visual -->
+            <div class="bg-white p-3 rounded-2xl border border-slate-200 min-h-[52px] flex flex-wrap items-center mb-3">
+              ${starIconsHtml}
+            </div>
+          </div>
+
+          <!-- Tindakan Guru (Pentadbir) -->
+          <div class="teacher-only border-t border-slate-200 pt-2.5 mt-1 space-y-2">
+            <div class="flex items-center justify-between">
+              <button onclick="openAddStarModal('${student.id}')" title="Buka Amalan Baik & Bintang" class="w-full py-2 bg-emerald-500 hover:bg-emerald-400 text-white rounded-xl text-xs font-extrabold border border-emerald-300 shadow-sm transition flex items-center justify-center space-x-1.5">
+                <i class="fa-solid fa-list-check text-xs"></i>
+                <span>+ Amalan Baik & Bintang</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between text-xs">
+              <button onclick="quickAddStar('${student.id}', 1)" title="Tambah 1 Bintang Pantas" class="px-2.5 py-1 bg-amber-100 hover:bg-amber-200 text-amber-900 rounded-lg font-bold">
+                +1 ⭐ Pantas
+              </button>
+              <button onclick="quickRemoveStar('${student.id}')" title="Tolak 1 Bintang" class="px-2.5 py-1 bg-slate-200 hover:bg-slate-300 text-slate-700 rounded-lg font-bold">
+                -1 ⭐
+              </button>
+              <button onclick="askDeleteStudent('${student.id}')" title="Padam Murid" class="p-1 bg-rose-100 hover:bg-rose-200 text-rose-700 rounded-lg font-bold px-2">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      document.getElementById('totalStudentsCount').textContent = `${studentsData.length} Orang`;
+
+      if (currentRole === 'parent') {
+        document.querySelectorAll('.teacher-only').forEach(el => el.classList.add('hidden'));
+      } else {
+        document.querySelectorAll('.teacher-only').forEach(el => el.classList.remove('hidden'));
+      }
+    }
+
+    // Kemaskini Kad Ringkasan & Top Student
+    function updateHeaderAnalytics() {
+      const monthNames = ["", "Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai", "Ogos", "September", "Oktober", "November", "Disember"];
+      document.getElementById('topStudentMonthName').textContent = monthNames[currentMonth];
+
+      let totalStars = 0;
+      let topStudent = null;
+      let maxStars = -1;
+
+      studentsData.forEach(student => {
+        const stars = student.monthlyStars[currentMonth] || 0;
+        totalStars += stars;
+
+        if (stars > maxStars && stars > 0) {
+          maxStars = stars;
+          topStudent = student;
+        }
+      });
+
+      document.getElementById('totalStarsMonth').textContent = `${totalStars}`;
+
+      if (topStudent) {
+        document.getElementById('topStudentName').textContent = topStudent.name;
+        document.getElementById('topStudentStars').textContent = `${maxStars} Bintang Tumpuan`;
+      } else {
+        document.getElementById('topStudentName').textContent = "Tiada Rekod";
+        document.getElementById('topStudentStars').textContent = "0 Bintang";
+      }
+    }
+
+    // Dropdown Murid
+    function populateStudentDropdowns() {
+      const parentSelect = document.getElementById('parentStudentSelect');
+      parentSelect.innerHTML = '';
+
+      studentsData.forEach(student => {
+        const opt = document.createElement('option');
+        opt.value = student.id;
+        opt.textContent = student.name;
+        parentSelect.appendChild(opt);
+      });
+
+      if (studentsData.length > 0) {
+        if (!studentsData.some(s => String(s.id) === String(selectedParentStudentId))) {
+          selectedParentStudentId = String(studentsData[0].id);
+        }
+      }
+    }
+
+    // Kemaskini Peranan UI
+    function updateRoleUI() {
+      const roleBadge = document.getElementById('userRoleBadge');
+      const userInfoText = document.getElementById('userInfoText');
+      const teacherActions = document.getElementById('teacherActions');
+      const parentNoticeBanner = document.getElementById('parentNoticeBanner');
+      const parentDetailSection = document.getElementById('parentDetailSection');
+
+      if (currentRole === 'teacher') {
+        roleBadge.className = "inline-block px-3 py-1 bg-white/20 text-white text-xs font-bold rounded-full backdrop-blur-md border border-white/30 shadow-sm";
+        roleBadge.innerHTML = `<i class="fa-solid fa-user-shield mr-1"></i> Mod Guru (Pentadbir)`;
+        userInfoText.textContent = currentTeacherName;
+        teacherActions.classList.remove('hidden');
+        parentNoticeBanner.classList.add('hidden');
+        parentDetailSection.classList.add('hidden');
+      } else {
+        const student = studentsData.find(s => String(s.id) === String(selectedParentStudentId));
+        roleBadge.className = "inline-block px-3 py-1 bg-amber-300 text-indigo-950 text-xs font-extrabold rounded-full border border-amber-100 shadow-sm";
+        roleBadge.innerHTML = `<i class="fa-solid fa-house-user mr-1"></i> Mod Ibu Bapa`;
+        userInfoText.textContent = `Waris ${student ? student.name : ''}`;
+        teacherActions.classList.add('hidden');
+        parentNoticeBanner.classList.remove('hidden');
+        document.getElementById('parentStudentName').textContent = student ? student.name : '';
+        parentDetailSection.classList.remove('hidden');
+      }
+
+      renderStudentCards();
+    }
+
+    // Paparan Ibu Bapa
+    function renderParentSection() {
+      if (currentRole !== 'parent') return;
+
+      const student = studentsData.find(s => String(s.id) === String(selectedParentStudentId));
+      if (!student) return;
+
+      const sorted = [...studentsData].sort((a, b) => (b.monthlyStars[currentMonth] || 0) - (a.monthlyStars[currentMonth] || 0));
+      const rank = sorted.findIndex(s => String(s.id) === String(student.id)) + 1;
+      document.getElementById('parentChildRank').textContent = `#${rank}`;
+
+      let grandTotal = 0;
+      Object.values(student.monthlyStars).forEach(v => grandTotal += v);
+      document.getElementById('parentChildTotalStars').textContent = `${grandTotal} ⭐`;
+
+      const logsThisMonth = student.logs.filter(l => l.month === parseInt(currentMonth));
+      if (logsThisMonth.length > 0) {
+        document.getElementById('parentChildTopBehavior').textContent = logsThisMonth[0].behavior;
+      } else {
+        document.getElementById('parentChildTopBehavior').textContent = "Tiada Catatan Bulan Ini";
+      }
+
+      const logTbody = document.getElementById('parentBehaviorLogsTable');
+      logTbody.innerHTML = '';
+
+      if (logsThisMonth.length === 0) {
+        logTbody.innerHTML = `<tr><td colspan="3" class="px-4 py-3 text-center text-slate-400 italic font-medium">Tiada kelakuan baik direkodkan pada bulan ini lagi.</td></tr>`;
+      } else {
+        logsThisMonth.forEach(log => {
+          const tr = document.createElement('tr');
+          tr.className = "hover:bg-slate-50";
+          tr.innerHTML = `
+            <td class="px-4 py-2.5 font-bold text-slate-500 text-xs">${log.date}</td>
+            <td class="px-4 py-2.5 font-extrabold text-slate-800 text-sm">${log.behavior}</td>
+            <td class="px-4 py-2.5 text-center font-extrabold text-amber-500 text-sm">+${log.stars} ⭐</td>
+          `;
+          logTbody.appendChild(tr);
+        });
+      }
+    }
+
+    // Penukaran Bulan & Tab
+    window.changeMonth = function() {
+      currentMonth = parseInt(document.getElementById('monthSelect').value);
+      renderUI();
+      if (!document.getElementById('tabAnalytics').classList.contains('hidden')) {
+        renderCharts();
+      }
+    };
+
+    window.switchTab = function(tab) {
+      const tabTable = document.getElementById('tabTable');
+      const tabAnalytics = document.getElementById('tabAnalytics');
+      const btnTable = document.getElementById('tabTableBtn');
+      const btnAnalytics = document.getElementById('tabAnalyticsBtn');
+
+      if (tab === 'table') {
+        tabTable.classList.remove('hidden');
+        tabAnalytics.classList.add('hidden');
+        btnTable.className = "px-5 py-2.5 rounded-2xl text-sm font-extrabold bg-amber-400 text-indigo-950 shadow-md border-2 border-amber-300";
+        btnAnalytics.className = "px-5 py-2.5 rounded-2xl text-sm font-extrabold text-slate-600 hover:bg-amber-100 transition";
+      } else {
+        tabTable.classList.add('hidden');
+        tabAnalytics.classList.remove('hidden');
+        btnAnalytics.className = "px-5 py-2.5 rounded-2xl text-sm font-extrabold bg-amber-400 text-indigo-950 shadow-md border-2 border-amber-300";
+        btnTable.className = "px-5 py-2.5 rounded-2xl text-sm font-extrabold text-slate-600 hover:bg-amber-100 transition";
+        renderCharts();
+      }
+    };
+
+    // Kawalan Murid
+    window.openAddStudentModal = function() {
+      document.getElementById('addStudentModal').classList.remove('hidden');
+    };
+
+    window.closeAddStudentModal = function() {
+      document.getElementById('addStudentModal').classList.add('hidden');
+      document.getElementById('newStudentNameInput').value = '';
+    };
+
+    window.saveNewStudent = function(e) {
+      e.preventDefault();
+      const nameInput = document.getElementById('newStudentNameInput').value.trim();
+
+      if (!nameInput) return;
+
+      const newId = String(Date.now());
+      let monthlyStars = {};
+      let logs = [];
+      for (let m = 1; m <= 12; m++) {
+        monthlyStars[m] = 0;
+      }
+
+      studentsData.push({
+        id: newId,
+        name: nameInput,
+        monthlyStars: monthlyStars,
+        logs: logs
+      });
+
+      saveToCloudData();
+      renderUI();
+      closeAddStudentModal();
+    };
+
+    window.askDeleteStudent = function(studentId) {
+      const student = studentsData.find(s => String(s.id) === String(studentId));
+      if (!student) return;
+
+      studentIdToDelete = studentId;
+      document.getElementById('deleteStudentNameText').textContent = student.name;
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    };
+
+    window.closeDeleteModal = function() {
+      studentIdToDelete = null;
+      document.getElementById('confirmDeleteModal').classList.add('hidden');
+    };
+
+    window.executeStudentDeletion = function() {
+      if (!studentIdToDelete) return;
+
+      studentsData = studentsData.filter(s => String(s.id) !== String(studentIdToDelete));
+      saveToCloudData();
+      closeDeleteModal();
+      renderUI();
+    };
+
+    // Kawalan Modal Tambah Bintang
+    window.openAddStarModal = function(studentId = null) {
+      if (!studentId && studentsData.length > 0) {
+        studentId = studentsData[0].id;
+      }
+      targetStudentForStarId = String(studentId);
+      
+      const student = studentsData.find(s => String(s.id) === targetStudentForStarId);
+      if (student) {
+        document.getElementById('modalStudentNameDisplay').textContent = student.name;
+      }
+      
+      document.getElementById('addStarModal').classList.remove('hidden');
+    };
+
+    window.closeAddStarModal = function() {
+      document.getElementById('addStarModal').classList.add('hidden');
+    };
+
+    window.quickAddStar = function(studentId, count) {
+      const student = studentsData.find(s => String(s.id) === String(studentId));
+      if (student) {
+        student.monthlyStars[currentMonth] = (student.monthlyStars[currentMonth] || 0) + count;
+        student.logs.push({
+          id: Date.now(),
+          month: currentMonth,
+          date: new Date().toISOString().split('T')[0],
+          behavior: "⭐ Pujian Kelakuan Baik Harian",
+          stars: count
+        });
+
+        saveToCloudData();
+        renderUI();
+      }
+    };
+
+    window.quickRemoveStar = function(studentId) {
+      const student = studentsData.find(s => String(s.id) === String(studentId));
+      if (student && (student.monthlyStars[currentMonth] || 0) > 0) {
+        student.monthlyStars[currentMonth] -= 1;
+        saveToCloudData();
+        renderUI();
+      }
+    };
+
+    window.resetMonthStars = function() {
+      studentsData.forEach(student => {
+        student.monthlyStars[currentMonth] = 0;
+        student.logs = student.logs.filter(l => l.month !== currentMonth);
+      });
+      saveToCloudData();
+      renderUI();
+    };
+
+    window.checkCustomBehavior = function() {
+      const val = document.getElementById('modalBehaviorSelect').value;
+      const customGroup = document.getElementById('customBehaviorGroup');
+      if (val.includes('Lain-lain')) {
+        customGroup.classList.remove('hidden');
+      } else {
+        customGroup.classList.add('hidden');
+      }
+    };
+
+    window.saveStarEntry = function(e) {
+      e.preventDefault();
+      const date = document.getElementById('modalDate').value;
+      let behavior = document.getElementById('modalBehaviorSelect').value;
+      const customBehavior = document.getElementById('modalCustomBehavior').value;
+      const starCount = parseInt(document.getElementById('modalStarCount').value);
+
+      if (behavior.includes('Lain-lain') && customBehavior) {
+        behavior = "✏️ " + customBehavior;
+      }
+
+      const student = studentsData.find(s => String(s.id) === String(targetStudentForStarId));
+      if (student) {
+        student.monthlyStars[currentMonth] = (student.monthlyStars[currentMonth] || 0) + starCount;
+        student.logs.push({
+          id: Date.now(),
+          month: currentMonth,
+          date: date,
+          behavior: behavior,
+          stars: starCount
+        });
+
+        saveToCloudData();
+        renderUI();
+        closeAddStarModal();
+      }
+    };
+
+    // Modal & Log Masuk
+    window.toggleLoginModal = function() {
+      const modal = document.getElementById('loginModal');
+      modal.classList.toggle('hidden');
+    };
+
+    window.selectRoleTab = function(role) {
+      const btnTeacher = document.getElementById('roleBtnTeacher');
+      const btnParent = document.getElementById('roleBtnParent');
+      const formTeacher = document.getElementById('formTeacherLogin');
+      const formParent = document.getElementById('formParentLogin');
+
+      if (role === 'teacher') {
+        btnTeacher.className = "w-1/2 py-2.5 text-sm font-extrabold border-b-4 border-amber-500 text-amber-600";
+        btnParent.className = "w-1/2 py-2.5 text-sm font-extrabold text-slate-400 border-b-4 border-transparent hover:text-slate-600";
+        formTeacher.classList.remove('hidden');
+        formParent.classList.add('hidden');
+      } else {
+        btnParent.className = "w-1/2 py-2.5 text-sm font-extrabold border-b-4 border-sky-500 text-sky-600";
+        btnTeacher.className = "w-1/2 py-2.5 text-sm font-extrabold text-slate-400 border-b-4 border-transparent hover:text-slate-600";
+        formParent.classList.remove('hidden');
+        formTeacher.classList.add('hidden');
+      }
+    };
+
+    window.handleTeacherLogin = function(e) {
+      e.preventDefault();
+      const enteredPassword = document.getElementById('teacherPasswordInput').value;
+      if (enteredPassword !== '0000') {
+        alert('Kata laluan guru tidak betul!');
+        return;
+      }
+      currentRole = 'teacher';
+      currentTeacherName = document.getElementById('teacherNameInput').value || 'Cikgu Hidayah';
+      toggleLoginModal();
+      renderUI();
+    };
+
+    window.handleParentLogin = function(e) {
+      e.preventDefault();
+      currentRole = 'parent';
+      selectedParentStudentId = String(document.getElementById('parentStudentSelect').value);
+      toggleLoginModal();
+      renderUI();
+    };
+
+    window.switchRole = function(role) {
+      currentRole = role;
+      renderUI();
+    };
+
+    // LOGIK TANDATANGAN DIGITAL CANVAS
+    function initSignaturePad() {
+      sigCanvas = document.getElementById('signaturePad');
+      if (!sigCanvas) return;
+      sigCtx = sigCanvas.getContext('2d');
+
+      sigCtx.lineWidth = 2.5;
+      sigCtx.lineCap = 'round';
+      sigCtx.strokeStyle = '#0f172a';
+
+      sigCanvas.addEventListener('mousedown', startDrawing);
+      sigCanvas.addEventListener('mousemove', draw);
+      sigCanvas.addEventListener('mouseup', stopDrawing);
+      sigCanvas.addEventListener('mouseleave', stopDrawing);
+
+      sigCanvas.addEventListener('touchstart', (e) => {
+        e.preventDefault();
+        const touch = e.touches[0];
+        const rect = sigCanvas.getBoundingClientRect();
+        isDrawing = true;
+        sigCtx.beginPath();
+        sigCtx.moveTo(touch.clientX - rect.left, touch.clientY - rect.top);
+      });
+
+      sigCanvas.addEventListener('touchmove', (e) => {
+        e.preventDefault();
+        if (!isDrawing) return;
+        const touch = e.touches[0];
+        const rect = sigCanvas.getBoundingClientRect();
+        sigCtx.lineTo(touch.clientX - rect.left, touch.clientY - rect.top);
+        sigCtx.stroke();
+      });
+
+      sigCanvas.addEventListener('touchend', stopDrawing);
+    }
+
+    function startDrawing(e) {
+      isDrawing = true;
+      const rect = sigCanvas.getBoundingClientRect();
+      sigCtx.beginPath();
+      sigCtx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+    }
+
+    function draw(e) {
+      if (!isDrawing) return;
+      const rect = sigCanvas.getBoundingClientRect();
+      sigCtx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+      sigCtx.stroke();
+    }
+
+    function stopDrawing() {
+      isDrawing = false;
+    }
+
+    window.openSignatureModal = function() {
+      document.getElementById('signatureModal').classList.remove('hidden');
+    };
+
+    window.closeSignatureModal = function() {
+      document.getElementById('signatureModal').classList.add('hidden');
+    };
+
+    window.clearSignaturePad = function() {
+      sigCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
+    };
+
+    window.saveSignaturePad = function() {
+      teacherSignatureImage = sigCanvas.toDataURL('image/png');
+      saveToCloudData();
+      closeSignatureModal();
+      alert('Tandatangan digital berjaya disimpan! Ia akan diselaraskan secara automatik ke awan.');
+    };
+
+    // SISTEM PERCETAKAN DOKUMEN & TANDATANGAN DIGITAL
+    window.openPrintPreview = function(mode) {
+      const monthNames = ["", "Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai", "Ogos", "September", "Oktober", "November", "Disember"];
+      const selectedMonthName = monthNames[currentMonth];
+      const printDateStr = new Date().toLocaleDateString('ms-MY', { year: 'numeric', month: 'long', day: 'numeric' });
+
+      let signatureHtml = '';
+      if (teacherSignatureImage) {
+        signatureHtml = `
+          <div class="flex flex-col items-center justify-center">
+            <img src="${teacherSignatureImage}" alt="Tandatangan Digital Guru" class="h-16 object-contain mb-1" />
+            <span class="text-[10px] text-emerald-600 font-semibold uppercase tracking-wider">[ Disahkan Digital ]</span>
+          </div>
+        `;
+      } else {
+        signatureHtml = `
+          <div class="h-12 flex items-center justify-center">
+            <span class="font-signature text-2xl text-indigo-900">${currentTeacherName}</span>
+          </div>
+        `;
+      }
+
+      let docHtml = '';
+
+      if (mode === 'parent') {
+        const student = studentsData.find(s => String(s.id) === String(selectedParentStudentId));
+        if (!student) return;
+
+        const starsThisMonth = student.monthlyStars[currentMonth] || 0;
+        let grandTotal = 0;
+        Object.values(student.monthlyStars).forEach(v => grandTotal += v);
+        const logsThisMonth = student.logs.filter(l => l.month === parseInt(currentMonth));
+
+        const sorted = [...studentsData].sort((a, b) => (b.monthlyStars[currentMonth] || 0) - (a.monthlyStars[currentMonth] || 0));
+        const rank = sorted.findIndex(s => String(s.id) === String(student.id)) + 1;
+
+        docHtml = `
+          <div class="bg-white p-8 rounded-2xl shadow-sm border-2 border-slate-300 max-w-2xl mx-auto text-slate-800">
+            <div class="text-center border-b-2 border-amber-400 pb-4 mb-6">
+              <h1 class="text-xl font-extrabold text-indigo-950 uppercase tracking-wide">PRASEKOLAH AL FARABI 2026</h1>
+              <p class="text-xs text-slate-600 font-bold mt-1">LAPORAN GANJARAN BINTANG & SAHSIAH MURID (${selectedMonthName.toUpperCase()})</p>
+            </div>
+
+            <div class="bg-amber-50 p-4 rounded-xl mb-6 border border-amber-200 flex justify-between items-center">
+              <div>
+                <p class="text-xs text-amber-700 font-bold uppercase">Nama Murid</p>
+                <h2 class="text-lg font-extrabold text-indigo-950">${student.name}</h2>
+              </div>
+              <div class="text-right">
+                <p class="text-xs text-amber-700 font-bold uppercase">Bulan Rekod</p>
+                <p class="text-sm font-bold text-slate-800">${selectedMonthName} 2026</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 text-center mb-6">
+              <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                <p class="text-xs text-slate-500 font-bold uppercase">Bintang Bulan Ini</p>
+                <p class="text-xl font-extrabold text-amber-500 mt-1">${starsThisMonth} ⭐</p>
+              </div>
+              <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                <p class="text-xs text-slate-500 font-bold uppercase">Kedudukan Kelas</p>
+                <p class="text-xl font-extrabold text-indigo-700 mt-1">#${rank}</p>
+              </div>
+              <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                <p class="text-xs text-slate-500 font-bold uppercase">Terkumpul (Jan-Dis)</p>
+                <p class="text-xl font-extrabold text-emerald-600 mt-1">${grandTotal} ⭐</p>
+              </div>
+            </div>
+
+            <div class="mb-8">
+              <h4 class="text-xs font-bold uppercase text-slate-500 mb-2">Log Kelakuan Baik & Pujian (${selectedMonthName}):</h4>
+              <table class="w-full text-left text-xs border-collapse">
+                <thead>
+                  <tr class="bg-slate-100 border border-slate-300">
+                    <th class="p-2 border border-slate-300">Tarikh</th>
+                    <th class="p-2 border border-slate-300">Amalan Baik / Catatan Guru</th>
+                    <th class="p-2 border border-slate-300 text-center">Bintang</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${logsThisMonth.length > 0 ? logsThisMonth.map(l => `
+                    <tr class="border border-slate-200">
+                      <td class="p-2 border border-slate-200">${l.date}</td>
+                      <td class="p-2 border border-slate-200 font-semibold">${l.behavior}</td>
+                      <td class="p-2 border border-slate-200 text-center font-bold text-amber-600">+${l.stars} ⭐</td>
+                    </tr>
+                  `).join('') : `
+                    <tr>
+                      <td colspan="3" class="p-3 text-center text-slate-400 italic border border-slate-200">Tiada catatan kelakuan baik bulan ini lagi.</td>
+                    </tr>
+                  `}
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Tandatangan Digital Guru -->
+            <div class="flex justify-between items-end pt-6 border-t border-slate-200 text-xs">
+              <div class="w-48 text-center">
+                <p class="text-slate-500 mb-1">Disahkan secara digital oleh,</p>
+                ${signatureHtml}
+                <p class="font-bold text-slate-900 border-t border-slate-300 pt-1 mt-1">(${currentTeacherName})</p>
+                <p class="text-slate-500 text-[11px]">Guru Prasekolah Al Farabi</p>
+              </div>
+              <div class="text-right">
+                <p class="text-slate-500">Tarikh Cetakan:</p>
+                <p class="font-bold text-slate-800">${printDateStr}</p>
+              </div>
+            </div>
+          </div>
+        `;
+      } else {
+        docHtml = `
+          <div class="bg-white p-8 rounded-2xl shadow-sm border-2 border-slate-300 max-w-3xl mx-auto text-slate-800">
+            <div class="text-center border-b-2 border-indigo-900 pb-4 mb-6">
+              <h1 class="text-2xl font-extrabold text-indigo-950 uppercase tracking-wide">PRASEKOLAH AL FARABI 2026</h1>
+              <p class="text-xs text-slate-600 font-bold uppercase mt-1">CARTA GANJARAN BINTANG MURID — BULAN ${selectedMonthName.toUpperCase()}</p>
+            </div>
+
+            <table class="w-full text-left text-xs border-collapse mb-8">
+              <thead>
+                <tr class="bg-slate-100 border border-slate-300 font-bold uppercase text-slate-700">
+                  <th class="p-2.5 border border-slate-300 text-center w-10">No</th>
+                  <th class="p-2.5 border border-slate-300">Nama Murid</th>
+                  <th class="p-2.5 border border-slate-300 text-center w-28">Jumlah Bintang</th>
+                  <th class="p-2.5 border border-slate-300">Simbol Bintang</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                ${studentsData.map((student, idx) => {
+                  const stars = student.monthlyStars[currentMonth] || 0;
+                  let starsHtml = stars > 0 ? '⭐'.repeat(stars) : '-';
+                  return `
+                    <tr class="border border-slate-200">
+                      <td class="p-2 border border-slate-200 text-center font-bold text-slate-400">${idx + 1}</td>
+                      <td class="p-2 border border-slate-200 font-bold text-slate-800">${student.name}</td>
+                      <td class="p-2 border border-slate-200 text-center font-extrabold text-indigo-900">${stars} ⭐</td>
+                      <td class="p-2 border border-slate-200 text-amber-500 font-bold text-sm">${starsHtml}</td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+
+            <!-- Tandatangan Digital Guru -->
+            <div class="flex justify-between items-end pt-6 border-t border-slate-200 text-xs">
+              <div class="w-48 text-center">
+                <p class="text-slate-500 mb-1">Disahkan secara digital oleh,</p>
+                ${signatureHtml}
+                <p class="font-bold text-slate-900 border-t border-slate-300 pt-1 mt-1">(${currentTeacherName})</p>
+                <p class="text-slate-500 text-[11px]">Guru Prasekolah Al Farabi</p>
+              </div>
+              <div class="text-right">
+                <p class="text-slate-500">Tarikh Cetakan:</p>
+                <p class="font-bold text-slate-800">${printDateStr}</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      currentPrintHTML = docHtml;
+      document.getElementById('printModalPreviewContent').innerHTML = docHtml;
+      document.getElementById('printPreviewModal').classList.remove('hidden');
+    };
+
+    window.closePrintPreviewModal = function() {
+      document.getElementById('printPreviewModal').classList.add('hidden');
+    };
+
+    window.openPrintInNewWindow = function() {
+      const printWin = window.open('', '_blank');
+      if (!printWin) {
+        alert("Sila benarkan pop-up pada pelayar anda untuk membuka tetingkap cetakan.");
+        return;
+      }
+
+      printWin.document.write(`
+        <!DOCTYPE html>
+        <html lang="ms">
+        <head>
+          <meta charset="UTF-8">
+          <title>Cetak Dokumen - Prasekolah Al Farabi 2026</title>
+          <script src="https://cdn.tailwindcss.com"><\/script>
+          <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+          <style>
+            .font-signature { font-family: 'Dancing Script', cursive; }
+            @media print {
+              .no-print-btn { display: none !important; }
+            }
+          </style>
+        </head>
+        <body class="bg-slate-100 p-6 flex flex-col items-center">
+          <div class="no-print-btn mb-6 flex space-x-3">
+            <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-2.5 rounded-xl shadow cursor-pointer text-sm">
+              🖨️ Cetak Sekarang / Simpan Sebagai PDF
+            </button>
+            <button onclick="window.close()" class="bg-slate-300 hover:bg-slate-400 text-slate-800 font-bold px-4 py-2.5 rounded-xl cursor-pointer text-sm">
+              Tutup Tetingkap
+            </button>
+          </div>
+          <div class="w-full">
+            ${currentPrintHTML}
+          </div>
+          <script>
+            window.onload = function() {
+              setTimeout(function() {
+                window.print();
+              }, 500);
+            };
+          <\/script>
+        </body>
+        </html>
+      `);
+      printWin.document.close();
+    };
+
+    // Chart.js Analisis
+    function renderCharts() {
+      const sorted = [...studentsData].sort((a, b) => (b.monthlyStars[currentMonth] || 0) - (a.monthlyStars[currentMonth] || 0)).slice(0, 8);
+      const labels = sorted.map(s => s.name);
+      const data = sorted.map(s => s.monthlyStars[currentMonth] || 0);
+
+      const ctx1 = document.getElementById('topStudentsChart').getContext('2d');
+      if (topChartInstance) topChartInstance.destroy();
+
+      topChartInstance = new Chart(ctx1, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'Bilangan Bintang',
+            data: data,
+            backgroundColor: '#f59e0b',
+            borderRadius: 12
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: true, ticks: { stepSize: 1 } }
+          }
+        }
+      });
+
+      let behaviorCounts = {};
+      studentsData.forEach(s => {
+        s.logs.filter(l => l.month === currentMonth).forEach(l => {
+          behaviorCounts[l.behavior] = (behaviorCounts[l.behavior] || 0) + 1;
+        });
+      });
+
+      const pieLabels = Object.keys(behaviorCounts);
+      const pieData = Object.values(behaviorCounts);
+
+      const ctx2 = document.getElementById('behaviorPieChart').getContext('2d');
+      if (behaviorChartInstance) behaviorChartInstance.destroy();
+
+      behaviorChartInstance = new Chart(ctx2, {
+        type: 'doughnut',
+        data: {
+          labels: pieLabels.length > 0 ? pieLabels : ['Tiada Data'],
+          datasets: [{
+            data: pieData.length > 0 ? pieData : [1],
+            backgroundColor: ['#f59e0b', '#10b981', '#3b82f6', '#ec4899', '#8b5cf6', '#64748b']
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom' }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
